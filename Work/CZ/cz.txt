@@ -4,3 +4,18 @@ Gard : https://rprogard.cizaro.net/
 
 importshopify : https://importshopify.cizaro.net/login
 
+import order : https://rpro.cizaro.net/
+
+Order Lookup : https://rpro.cizaro.net/staff/archive
+
+Remote server : https://www.zerotier.com/download/
+                Network ID : 8056c2e21c0c8a19
+
+AAib Online Banks : https://personal-banking.aaib.com/login
+
+                   42781438 - E   @6  4
+                   Account # : 1021204660010202
+                   IBAN : EG060057000801021204660010202
+
+                   
+                  
